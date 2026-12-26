@@ -1,0 +1,26 @@
+{
+  "universe_usage_history": [
+    {
+      "universe": "descriptive",
+      "assignment_id": "night-lords-sre-devops-2026-12-26",
+      "used_at": "2026-12-26T22:19:20Z"
+    }
+  ],
+  "assignment_cast_snapshots": {
+    "night-lords-sre-devops-2026-12-26": {
+      "universe": "descriptive",
+      "agents": {
+        "konrad": "Konrad",
+        "talos": "Talos",
+        "octavia": "Octavia",
+        "variel": "Variel",
+        "cyrion": "Cyrion",
+        "septimus": "Septimus",
+        "sevatar": "Sevatar"
+      },
+      "created_at": "2026-12-26T22:19:20Z"
+    }
+  },
+  "transaction_id": "40591165-0a98-4c16-b47b-3837210289fa",
+  "registry_revision": 2
+}

@@ -1,0 +1,79 @@
+{
+  "schema": "squad-agent-provenance/v1",
+  "schema_version": 1,
+  "revision": 2,
+  "generated_at": "2026-12-26T22:19:20Z",
+  "agents": {
+    "konrad": {
+      "persistent_name": "Konrad",
+      "display_name": "Konrad",
+      "universe": "descriptive",
+      "created_at": "2026-12-26T22:19:20Z",
+      "updated_at": "2026-12-26T22:19:20Z",
+      "legacy_named": false,
+      "status": "active",
+      "role": "Lead Orchestrator"
+    },
+    "talos": {
+      "persistent_name": "Talos",
+      "display_name": "Talos",
+      "universe": "descriptive",
+      "created_at": "2026-12-26T22:19:20Z",
+      "updated_at": "2026-12-26T22:19:20Z",
+      "legacy_named": false,
+      "status": "active",
+      "role": "Azure SRE and Delivery Lead"
+    },
+    "octavia": {
+      "persistent_name": "Octavia",
+      "display_name": "Octavia",
+      "universe": "descriptive",
+      "created_at": "2026-12-26T22:19:20Z",
+      "updated_at": "2026-12-26T22:19:20Z",
+      "legacy_named": false,
+      "status": "active",
+      "role": "Azure Network Engineer"
+    },
+    "variel": {
+      "persistent_name": "Variel",
+      "display_name": "Variel",
+      "universe": "descriptive",
+      "created_at": "2026-12-26T22:19:20Z",
+      "updated_at": "2026-12-26T22:19:20Z",
+      "legacy_named": false,
+      "status": "active",
+      "role": "Azure Data Engineer"
+    },
+    "cyrion": {
+      "persistent_name": "Cyrion",
+      "display_name": "Cyrion",
+      "universe": "descriptive",
+      "created_at": "2026-12-26T22:19:20Z",
+      "updated_at": "2026-12-26T22:19:20Z",
+      "legacy_named": false,
+      "status": "active",
+      "role": "Azure Observability Engineer"
+    },
+    "septimus": {
+      "persistent_name": "Septimus",
+      "display_name": "Septimus",
+      "universe": "descriptive",
+      "created_at": "2026-12-26T22:19:20Z",
+      "updated_at": "2026-12-26T22:19:20Z",
+      "legacy_named": false,
+      "status": "active",
+      "role": "Incident Documentation Lead"
+    },
+    "sevatar": {
+      "persistent_name": "Sevatar",
+      "display_name": "Sevatar",
+      "universe": "descriptive",
+      "created_at": "2026-12-26T22:19:20Z",
+      "updated_at": "2026-12-26T22:19:20Z",
+      "legacy_named": false,
+      "status": "active",
+      "role": "Independent QA and Reviewer"
+    }
+  },
+  "transaction_id": "40591165-0a98-4c16-b47b-3837210289fa"
+}
